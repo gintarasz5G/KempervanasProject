@@ -1,5 +1,5 @@
 {
-  "version": 55,
-  "apk_url": "https://github.com/gintarasz5G/KempervanasProject/raw/main/android/kemperis_v55.apk",
-  "notes": "Nauja Kemperis programėlė (v55)\n\n- Nauja išvaizda. Būsena, šviesos, akumuliatorius ir istorija iš Google.\n- Valdymas SMS žinutėmis su patvirtinimu.\n- Važiavimų istorija iš Google ir YunTrack, gyva vieta žemėlapyje.\n- OBD skaitymas.\n- Po atnaujinimo nustatymus reikia įvesti iš naujo."
+  "version": 56,
+  "apk_url": "https://github.com/gintarasz5G/KempervanasProject/raw/main/android/kemperis_v56.apk",
+  "notes": "v56\n\n- Kiek laiko užteks energijos: dienomis ir valandomis.\n- Orų prognozė.\n- Aliarmų istorija.\n- Nustatymų užraktas su PIN.\n- Siauros apsaugos ir šviesų juostos.\n- Paspaudus kortelę atsidaro jos rodmenys, braukiant į šoną atsidaro kita kortelė."
 }
