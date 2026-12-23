@@ -1,5 +1,5 @@
 {
-  "version": 54,
-  "apk_url": "https://github.com/gintarasz5G/KempervanasProject/raw/main/android/kemperis_v54.apk",
-  "notes": "🚀 v35.7 - Full Audit Fixes & System Hardening (v54)\n\n✅ OBD: Fixed PID bitmap loop bug and consecutiveTimeouts initialization.\n✅ OBD: Ensured pending commands resolve on disconnect to prevent UI hangs.\n✅ NATIVE: Added re-entry protection to connect() and improved resource cleanup.\n✅ UI: Sensors are now cleared (---) immediately upon module disconnect.\n✅ UI: Fixed Junctek SOC fallback logic to respect real 0% readings.\n✅ UI: Added cross-check validation for alarm thresholds (Low > Critical)."
+  "version": 55,
+  "apk_url": "https://github.com/gintarasz5G/KempervanasProject/raw/main/android/kemperis_v55.apk",
+  "notes": "Nauja Kemperis programėlė (v55)\n\n- Nauja išvaizda. Būsena, šviesos, akumuliatorius ir istorija iš Google.\n- Valdymas SMS žinutėmis su patvirtinimu.\n- Važiavimų istorija iš Google ir YunTrack, gyva vieta žemėlapyje.\n- OBD skaitymas.\n- Po atnaujinimo nustatymus reikia įvesti iš naujo."
 }
