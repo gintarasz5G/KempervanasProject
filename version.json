@@ -1,5 +1,5 @@
 {
-  "version": 56,
-  "apk_url": "https://github.com/gintarasz5G/KempervanasProject/raw/main/android/kemperis_v56.apk",
-  "notes": "v56\n\n- Kiek laiko užteks energijos: dienomis ir valandomis.\n- Orų prognozė.\n- Aliarmų istorija.\n- Nustatymų užraktas su PIN.\n- Siauros apsaugos ir šviesų juostos.\n- Paspaudus kortelę atsidaro jos rodmenys, braukiant į šoną atsidaro kita kortelė."
+  "version": 57,
+  "apk_url": "https://github.com/gintarasz5G/KempervanasProject/raw/main/android/kemperis_v57.apk",
+  "notes": "v57\n\n- Orų prognozė: artimiausios 24 valandos ir kitos 5 dienos, tikslesnei vietai.\n- Slėgio pokytis kemperyje.\n- Apsauga ir šviesos: po vieną siaurą eilutę, tik būsena."
 }
