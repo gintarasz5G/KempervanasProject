@@ -1,5 +1,5 @@
 {
-  "version": 57,
-  "apk_url": "https://github.com/gintarasz5G/KempervanasProject/raw/main/android/kemperis_v57.apk",
-  "notes": "v57\n\n- Orų prognozė: artimiausios 24 valandos ir kitos 5 dienos, tikslesnei vietai.\n- Slėgio pokytis kemperyje.\n- Apsauga ir šviesos: po vieną siaurą eilutę, tik būsena."
+  "version": 58,
+  "apk_url": "https://github.com/gintarasz5G/KempervanasProject/raw/main/android/kemperis_v58.apk",
+  "notes": "v58\n\n- Slėgio kreivė ir tendencijos linija.\n- Mėnulio fazė.\n- Vėjo kryptis: dabar, kas valandą ir kas dieną."
 }
